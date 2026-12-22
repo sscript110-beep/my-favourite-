@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <meta charset="utf-8">
+  <head>
+    <title>My favourite</title>
+    <link rel="stylesheet"
+      href="style.css">
+  </head>
+  <body>
+    <h1 
+      style="background-color: skyblue;
+      color: white;
+      border-radius: 12px;
+      text-align: center;">
+      my favourite messanger
+    </h1>
+    <a href="message.html">
+      <button
+        style="position: absolute;
+        right: 80px;
+        background-color: skyblue;
+        border-radius: 4px;
+        color: white;
+        text-align: center;
+        border-color: white;">
+        my friend
+      </button>
+    </a>
+
+    <button 
+      style="position: absolute;
+      right: 190px;
+      background-color: skyblue;
+      border-radius: 4px;
+      color:white;
+      text-align: center;
+      border-color: white;">
+      my profile
+    </button>
+    <h3 
+      style="color:black;
+      position: absolute;
+      right: 300px;
+      bottom: 20px;
+      top: 150px;">
+      News
+    </h3>
+    <img 
+      style="position: absolute;
+      top: 195px;
+      bottom: 20px;
+      border-color: lightcyan;
+      border-radius: 12px;
+      left: 12px;"
+      src="Новости.jpg"
+      alt="новости"
+      title="новости"
+      width="250"
+      height="180"> 
+    <form id="form" data-api="/api/comments"
+      style="position: absolute;
+      top: 390px;
+      left: 12px;">
+      <input id="text" maxlength="300" required
+        style="height: 20px;
+        background-color: whitesmoke;
+        border-color: skyblue;
+        border-radius: 4px;">
+      <button
+        style="border: none;
+        height: 26px;
+        border-radius: 4px;
+        background-color: skyblue;
+        color: white;">
+        Оставить комментарий
+      </button>
+    </form>
+    <ul id="list"
+      style="position: absolute;
+      top: 420px;
+      left: 12px;
+      right: 12px;"></ul>
+    <script src="script.js"></script>
+  </body>
+</html>

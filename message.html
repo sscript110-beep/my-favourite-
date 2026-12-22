@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <meta charset="utf-8">
+  <head>
+    <title>My favourite</title>
+    <link rel="stylesheet"
+      href="style.css">
+  </head>
+  <body>
+    <h3>
+      Начните беседу первым
+    </h3>
+    <img
+      src="сообщение.jpg"
+      alt="сообщение"
+      title="сообщение"
+      width="250"
+      height="180">
+    <form id="form" data-api="/api/messages">
+      <input id="text" maxlength="300" required placeholder="Сообщение">
+      <button>Отправить</button>
+    </form>
+    <ul id="list"></ul>
+    <a href="index.html">Назад</a>
+    <script src="script.js"></script>
+  </body>
+</html>
